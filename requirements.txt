@@ -1,0 +1,8 @@
+# Project dependencies (Python 3.10 or newer)
+# Install: pip install -r requirements.txt
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scikit-learn>=1.3   # used from week 2 (model)
+xlrd>=2.0           # reads the .xls file provided by UCI
+jupyter>=1.0
