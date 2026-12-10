@@ -43,7 +43,7 @@ docs(readme) : modification du tableau d'avancement
 
 Projet à deux : **RobinCanovas** et **KouziBg**. Chacun committe son propre travail depuis son compte GitHub, pour que l'historique montre honnêtement qui a fait quoi. Chaque bloc passe par une pull request relue par l'autre. Les rôles alternent chaque semaine pour que les deux puissent défendre tout le projet à l'oral.
 
-| Semaine | RobinCanovas | KouziBg |
+| Semaine | RobinCanovas | Chamssedine ZAATOUT |
 | :-: | --- | --- |
 | 1. Données | Squelette du dépôt (README, licence, dépendances, notebook semaine 1) | Exécuter `01_exploration.ipynb` sur les vraies données, vérifier la licence et les modalités sur la page UCI, remplir « Takeaways », committer les 3 graphiques |
 | 2. Premier modèle | Fonction de coût de la régression logistique écrite à la main, explication des coefficients | Séparation apprentissage/test stratifiée (graine fixée), régression logistique scikit-learn, AUC |
